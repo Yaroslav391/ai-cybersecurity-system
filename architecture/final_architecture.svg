@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker><style>
+.t{font: bold 22px Arial;fill:#0f172a}.s{font:17px Arial;fill:#1e293b}.h{font:bold 18px Arial;fill:#fff}
+.b{stroke:#334155;stroke-width:2;rx:14}.arr{stroke:#334155;stroke-width:3;fill:none;marker-end:url(#a)}
+</style></defs>
+<rect width="1400" height="900" fill="#f8fafc"/>
+<text x="700" y="52" text-anchor="middle" class="t">Фінальна архітектура інтелектуальної системи кібербезпеки</text>
+<rect x="50" y="120" width="220" height="115" fill="#dbeafe" class="b"/><text x="160" y="158" text-anchor="middle" class="t">Користувачі</text><text x="160" y="190" text-anchor="middle" class="s">SOC • адміністратор</text><text x="160" y="214" text-anchor="middle" class="s">фахівець з ІБ</text>
+<rect x="340" y="120" width="250" height="115" fill="#c7d2fe" class="b"/><text x="465" y="158" text-anchor="middle" class="t">Приймання даних</text><text x="465" y="190" text-anchor="middle" class="s">сервери • робочі станції</text><text x="465" y="214" text-anchor="middle" class="s">Firewall • EDR • IOC</text>
+<rect x="660" y="120" width="250" height="115" fill="#bae6fd" class="b"/><text x="785" y="158" text-anchor="middle" class="t">Обробка даних</text><text x="785" y="190" text-anchor="middle" class="s">валідація • нормалізація</text><text x="785" y="214" text-anchor="middle" class="s">дедуплікація • контекст</text>
+<rect x="980" y="120" width="340" height="115" fill="#bbf7d0" class="b"/><text x="1150" y="158" text-anchor="middle" class="t">Оркестрація та правила</text><text x="1150" y="190" text-anchor="middle" class="s">підготовка ознак • пороги</text><text x="1150" y="214" text-anchor="middle" class="s">винятки • критичність активів</text>
+<path d="M270 178 H340 M590 178 H660 M910 178 H980" class="arr"/>
+<rect x="980" y="330" width="340" height="145" fill="#fef3c7" class="b"/><text x="1150" y="370" text-anchor="middle" class="t">Компонент ШІ</text><text x="1150" y="405" text-anchor="middle" class="s">Isolation Forest</text><text x="1150" y="435" text-anchor="middle" class="s">оцінка аномалії та причина</text><text x="1150" y="460" text-anchor="middle" class="s">людський контроль обов'язковий</text>
+<path d="M1150 235 V330" class="arr"/>
+<rect x="660" y="330" width="250" height="145" fill="#e0e7ff" class="b"/><text x="785" y="370" text-anchor="middle" class="t">Сховища даних</text><text x="785" y="405" text-anchor="middle" class="s">події • контекст</text><text x="785" y="435" text-anchor="middle" class="s">інциденти • аудит</text><text x="785" y="460" text-anchor="middle" class="s">модельні дані</text>
+<path d="M785 235 V330 M980 405 H910" class="arr"/>
+<rect x="340" y="600" width="250" height="125" fill="#fee2e2" class="b"/><text x="465" y="642" text-anchor="middle" class="t">Рішення аналітика</text><text x="465" y="675" text-anchor="middle" class="s">підтвердити / відхилити</text><text x="465" y="700" text-anchor="middle" class="s">пріоритет і план дій</text>
+<rect x="660" y="600" width="250" height="125" fill="#dcfce7" class="b"/><text x="785" y="642" text-anchor="middle" class="t">Керування інцидентами</text><text x="785" y="675" text-anchor="middle" class="s">картка • сповіщення</text><text x="785" y="700" text-anchor="middle" class="s">історія • статус</text>
+<rect x="980" y="600" width="340" height="125" fill="#ffedd5" class="b"/><text x="1150" y="642" text-anchor="middle" class="t">Реагування та інтеграції</text><text x="1150" y="675" text-anchor="middle" class="s">Firewall / EDR / ITSM</text><text x="1150" y="700" text-anchor="middle" class="s">лише після погодження</text>
+<path d="M1150 475 V535 H465 V600 M590 662 H660 M910 662 H980" class="arr"/>
+<text x="700" y="820" text-anchor="middle" class="s">За недоступності ШІ: збір телеметрії та базові правила продовжують роботу; критичні дії — вручну.</text>
+</svg>
